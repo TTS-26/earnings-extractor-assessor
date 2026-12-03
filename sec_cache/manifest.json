@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-03T00:59:52+08:00",
+  "fetched_at": "2026-12-04T04:58:12+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-18",
-    "end": "2026-12-02",
+    "start": "2026-11-19",
+    "end": "2026-12-03",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,110 +14,110 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-18&enddt=2026-12-02",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-19&enddt=2026-12-03",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 178 ms"
+      "detail": "HTTP 200, 59 KB in 159 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-18&enddt=2026-12-02&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-19&enddt=2026-12-03&from=100",
       "ok": true,
-      "detail": "HTTP 200, 53 KB in 64 ms"
+      "detail": "HTTP 200, 54 KB in 117 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 203 ms"
+      "detail": "HTTP 200, 148 KB in 136 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 86 ms"
+      "detail": "HTTP 200, 156 KB in 148 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 163 ms"
+      "detail": "HTTP 200, 153 KB in 127 ms"
     },
     {
-      "name": "CALERES INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/14707/000110465926130237/index.json",
+      "name": "USCB FINANCIAL HOLDINGS, INC. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1901637/000092708926000198/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 193 ms"
+      "detail": "HTTP 200, 1 KB in 1294 ms"
     },
     {
-      "name": "CALERES INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/14707/000110465926130237/cal-ex99d1.htm",
+      "name": "USCB FINANCIAL HOLDINGS, INC. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1901637/000092708926000198/0000927089-26-000198-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 11 KB in 43 ms"
+      "detail": "HTTP 200, 10 KB in 826 ms"
     },
     {
-      "name": "DONALDSON Co INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/index.json",
+      "name": "USCB FINANCIAL HOLDINGS, INC. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1901637/000092708926000198/ex_1051057.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 40 ms"
+      "detail": "HTTP 200, 24 KB in 824 ms"
     },
     {
-      "name": "DONALDSON Co INC filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/0000029644-26-000130-index.htm",
+      "name": "Victoria's Secret & Co. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/index.json",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 34 ms"
+      "detail": "HTTP 200, 1 KB in 929 ms"
     },
     {
-      "name": "DONALDSON Co INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/a991pr20261031.htm",
+      "name": "Victoria's Secret & Co. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/ex991vsxyq32026earningsrel.htm",
       "ok": true,
-      "detail": "HTTP 200, 374 KB in 147 ms"
+      "detail": "HTTP 200, 209 KB in 2052 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 86 ms"
+      "detail": "HTTP 200, 3,175 KB in 213 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 86 ms"
+      "detail": "HTTP 200, 4,447 KB in 234 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 90 ms"
+      "detail": "HTTP 200, 2,745 KB in 207 ms"
     },
     {
-      "name": "CALERES INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000014707.json",
+      "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 3,506 KB in 402 ms"
+      "detail": "HTTP 200, 1,242 KB in 108 ms"
     },
     {
-      "name": "DONALDSON Co INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000029644.json",
+      "name": "Victoria's Secret & Co. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001856437.json",
       "ok": true,
-      "detail": "HTTP 200, 3,609 KB in 301 ms"
+      "detail": "HTTP 200, 1,214 KB in 180 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000014707.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000029644.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001856437.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001901637.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_14707_000110465926130237_cal-ex99d1.htm",
-    "www.sec.gov_Archives_edgar_data_14707_000110465926130237_index.json",
-    "www.sec.gov_Archives_edgar_data_29644_000002964426000130_0000029644-26-000130-index.htm",
-    "www.sec.gov_Archives_edgar_data_29644_000002964426000130_a991pr20261031.htm",
-    "www.sec.gov_Archives_edgar_data_29644_000002964426000130_index.json"
+    "www.sec.gov_Archives_edgar_data_1856437_000185643726000029_ex991vsxyq32026earningsrel.htm",
+    "www.sec.gov_Archives_edgar_data_1856437_000185643726000029_index.json",
+    "www.sec.gov_Archives_edgar_data_1901637_000092708926000198_0000927089-26-000198-index.htm",
+    "www.sec.gov_Archives_edgar_data_1901637_000092708926000198_ex_1051057.htm",
+    "www.sec.gov_Archives_edgar_data_1901637_000092708926000198_index.json"
   ]
 }
