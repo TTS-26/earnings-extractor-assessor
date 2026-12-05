@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T10:52:16+08:00",
+  "fetched_at": "2026-12-05T11:01:17+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,55 +16,55 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-20&enddt=2026-12-04",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 30 ms"
+      "detail": "HTTP 200, 59 KB in 874 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-20&enddt=2026-12-04&from=100",
       "ok": true,
-      "detail": "HTTP 200, 48 KB in 21 ms"
+      "detail": "HTTP 200, 48 KB in 825 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 47 ms"
+      "detail": "HTTP 200, 148 KB in 90 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 18 ms"
+      "detail": "HTTP 200, 156 KB in 69 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 16 ms"
+      "detail": "HTTP 200, 153 KB in 48 ms"
     },
     {
       "name": "BOX INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526483685/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 124 ms"
+      "detail": "HTTP 200, 1 KB in 61 ms"
     },
     {
       "name": "BOX INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526483685/box-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 1,093 KB in 126 ms"
+      "detail": "HTTP 200, 1,093 KB in 130 ms"
     },
     {
       "name": "COOPER COMPANIES, INC. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 160 ms"
+      "detail": "HTTP 200, 1 KB in 56 ms"
     },
     {
       "name": "COOPER COMPANIES, INC. filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/0001628280-26-077124-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 53 ms"
+      "detail": "HTTP 200, 10 KB in 95 ms"
     },
     {
       "name": "COOPER COMPANIES, INC. press release",
@@ -76,31 +76,31 @@
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 36 ms"
+      "detail": "HTTP 200, 3,175 KB in 154 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 44 ms"
+      "detail": "HTTP 200, 4,447 KB in 90 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 175 ms"
+      "detail": "HTTP 200, 2,745 KB in 75 ms"
     },
     {
       "name": "BOX INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001372612.json",
       "ok": true,
-      "detail": "HTTP 200, 2,445 KB in 600 ms"
+      "detail": "HTTP 200, 2,445 KB in 151 ms"
     },
     {
       "name": "COOPER COMPANIES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000711404.json",
       "ok": true,
-      "detail": "HTTP 200, 3,727 KB in 1027 ms"
+      "detail": "HTTP 200, 3,727 KB in 189 ms"
     }
   ],
   "files": [
