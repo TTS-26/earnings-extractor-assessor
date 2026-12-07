@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T10:28:07+08:00",
+  "fetched_at": "2026-12-07T10:51:14+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,85 +16,85 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-22&enddt=2026-12-06",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 784 ms"
+      "detail": "HTTP 200, 59 KB in 67 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-22&enddt=2026-12-06&from=100",
       "ok": true,
-      "detail": "HTTP 200, 43 KB in 440 ms"
+      "detail": "HTTP 200, 43 KB in 15 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 68 ms"
+      "detail": "HTTP 200, 148 KB in 78 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 56 ms"
+      "detail": "HTTP 200, 156 KB in 18 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 45 ms"
+      "detail": "HTTP 200, 153 KB in 22 ms"
     },
     {
       "name": "KROGER CO filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 199 ms"
+      "detail": "HTTP 200, 1 KB in 124 ms"
     },
     {
       "name": "KROGER CO press release",
       "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 358 KB in 99 ms"
+      "detail": "HTTP 200, 358 KB in 153 ms"
     },
     {
       "name": "Lycia Therapeutics, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 256 ms"
+      "detail": "HTTP 200, 1 KB in 157 ms"
     },
     {
       "name": "Lycia Therapeutics, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/lyciaex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 200 ms"
+      "detail": "HTTP 200, 59 KB in 86 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 132 ms"
+      "detail": "HTTP 200, 3,175 KB in 92 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 139 ms"
+      "detail": "HTTP 200, 4,447 KB in 20 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 116 ms"
+      "detail": "HTTP 200, 2,745 KB in 26 ms"
     },
     {
       "name": "KROGER CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000056873.json",
       "ok": true,
-      "detail": "HTTP 200, 3,806 KB in 84 ms"
+      "detail": "HTTP 200, 3,806 KB in 297 ms"
     },
     {
       "name": "Lycia Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001806540.json",
       "ok": true,
-      "detail": "HTTP 200, 90 KB in 192 ms"
+      "detail": "HTTP 200, 90 KB in 19 ms"
     }
   ],
   "files": [
