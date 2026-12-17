@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T17:36:17+08:00",
+  "fetched_at": "2026-12-17T09:45:48+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -9,108 +9,122 @@
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 14,
-  "answered": 14,
+  "requests": 16,
+  "answered": 16,
   "sources": [
     {
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 261 ms"
+      "detail": "HTTP 200, 59 KB in 80 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16&from=100",
       "ok": true,
-      "detail": "HTTP 200, 49 KB in 182 ms"
+      "detail": "HTTP 200, 57 KB in 46 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 143 ms"
+      "detail": "HTTP 200, 149 KB in 166 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 21 ms"
+      "detail": "HTTP 200, 156 KB in 134 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 22 ms"
+      "detail": "HTTP 200, 153 KB in 97 ms"
     },
     {
-      "name": "CITIUS ONCOLOGY, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/index.json",
+      "name": "HENNESSY ADVISORS INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1145255/000143774926039251/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 176 ms"
+      "detail": "HTTP 200, 2 KB in 192 ms"
     },
     {
-      "name": "CITIUS ONCOLOGY, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/ea031442301ex99-1.htm",
+      "name": "HENNESSY ADVISORS INC filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1145255/000143774926039251/0001437749-26-039251-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 18 KB in 155 ms"
+      "detail": "HTTP 200, 10 KB in 133 ms"
     },
     {
-      "name": "KORN FERRY filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000042/index.json",
+      "name": "HENNESSY ADVISORS INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1145255/000143774926039251/ex_1054645.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 48 ms"
+      "detail": "HTTP 200, 52 KB in 94 ms"
     },
     {
-      "name": "KORN FERRY press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000042/kfy-20261031xex991q2fy27seq.htm",
+      "name": "Samsara Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/index.json",
       "ok": true,
-      "detail": "HTTP 200, 295 KB in 101 ms"
+      "detail": "HTTP 200, 2 KB in 161 ms"
+    },
+    {
+      "name": "Samsara Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/0001628280-26-077098-index.htm",
+      "ok": true,
+      "detail": "HTTP 200, 10 KB in 146 ms"
+    },
+    {
+      "name": "Samsara Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/samsaraepr-q32027.htm",
+      "ok": true,
+      "detail": "HTTP 200, 370 KB in 291 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 35 ms"
+      "detail": "HTTP 200, 3,175 KB in 178 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 33 ms"
+      "detail": "HTTP 200, 4,447 KB in 232 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 92 ms"
+      "detail": "HTTP 200, 2,745 KB in 175 ms"
     },
     {
-      "name": "CITIUS ONCOLOGY, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
+      "name": "HENNESSY ADVISORS INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001145255.json",
       "ok": true,
-      "detail": "HTTP 200, 354 KB in 118 ms"
+      "detail": "HTTP 200, 1,940 KB in 111 ms"
     },
     {
-      "name": "KORN FERRY company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000056679.json",
+      "name": "Samsara Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001642896.json",
       "ok": true,
-      "detail": "HTTP 200, 3,621 KB in 248 ms"
+      "detail": "HTTP 200, 1,009 KB in 239 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000056679.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001145255.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001642896.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001851484.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_1851484_000121390026126483_ea031442301ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1851484_000121390026126483_index.json",
-    "www.sec.gov_Archives_edgar_data_56679_000005667926000042_index.json",
-    "www.sec.gov_Archives_edgar_data_56679_000005667926000042_kfy-20261031xex991q2fy27seq.htm"
+    "www.sec.gov_Archives_edgar_data_1145255_000143774926039251_0001437749-26-039251-index.htm",
+    "www.sec.gov_Archives_edgar_data_1145255_000143774926039251_ex_1054645.htm",
+    "www.sec.gov_Archives_edgar_data_1145255_000143774926039251_index.json",
+    "www.sec.gov_Archives_edgar_data_1642896_000162828026077098_0001628280-26-077098-index.htm",
+    "www.sec.gov_Archives_edgar_data_1642896_000162828026077098_index.json",
+    "www.sec.gov_Archives_edgar_data_1642896_000162828026077098_samsaraepr-q32027.htm"
   ]
 }
