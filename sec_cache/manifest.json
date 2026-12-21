@@ -1,123 +1,130 @@
 {
-  "fetched_at": "2026-12-20T07:58:32+08:00",
+  "fetched_at": "2026-12-21T08:21:53+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-05",
-    "end": "2026-12-19",
+    "start": "2026-12-06",
+    "end": "2026-12-20",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 15,
-  "answered": 15,
+  "requests": 16,
+  "answered": 16,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-05&enddt=2026-12-19",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-06&enddt=2026-12-20",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 366 ms"
+      "detail": "HTTP 200, 59 KB in 142 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-05&enddt=2026-12-19&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-06&enddt=2026-12-20&from=100",
       "ok": true,
-      "detail": "HTTP 200, 42 KB in 229 ms"
+      "detail": "HTTP 200, 42 KB in 126 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 71 ms"
+      "detail": "HTTP 200, 148 KB in 169 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 38 ms"
+      "detail": "HTTP 200, 156 KB in 138 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 64 ms"
+      "detail": "HTTP 200, 153 KB in 123 ms"
     },
     {
-      "name": "HOOKER FURNISHINGS Corp filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/index.json",
+      "name": "Edesa Biotech, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 100 ms"
+      "detail": "HTTP 200, 1 KB in 139 ms"
     },
     {
-      "name": "HOOKER FURNISHINGS Corp filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/0001171843-26-007985-index.htm",
+      "name": "Edesa Biotech, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/0001171843-26-008070-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 511 ms"
+      "detail": "HTTP 200, 10 KB in 171 ms"
     },
     {
-      "name": "HOOKER FURNISHINGS Corp press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/exh_991.htm",
+      "name": "Edesa Biotech, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/exh_991.htm",
       "ok": true,
-      "detail": "HTTP 200, 298 KB in 100 ms"
+      "detail": "HTTP 200, 43 KB in 128 ms"
     },
     {
-      "name": "BNB Standard Corp filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/index.json",
+      "name": "NATIONAL BEVERAGE CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 442 ms"
+      "detail": "HTTP 200, 2 KB in 119 ms"
     },
     {
-      "name": "BNB Standard Corp press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/exhibit991-earningsrelea.htm",
+      "name": "NATIONAL BEVERAGE CORP filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/0001437749-26-039529-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 18 KB in 49 ms"
+      "detail": "HTTP 200, 11 KB in 170 ms"
+    },
+    {
+      "name": "NATIONAL BEVERAGE CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/ex_1057171.htm",
+      "ok": true,
+      "detail": "HTTP 200, 45 KB in 220 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 87 ms"
+      "detail": "HTTP 200, 3,175 KB in 190 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 78 ms"
+      "detail": "HTTP 200, 4,447 KB in 204 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 101 ms"
+      "detail": "HTTP 200, 2,745 KB in 181 ms"
     },
     {
-      "name": "HOOKER FURNISHINGS Corp company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001077688.json",
+      "name": "Edesa Biotech, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001540159.json",
       "ok": true,
-      "detail": "HTTP 200, 3,227 KB in 92 ms"
+      "detail": "HTTP 200, 1,530 KB in 313 ms"
     },
     {
-      "name": "BNB Standard Corp company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001482541.json",
+      "name": "NATIONAL BEVERAGE CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000069891.json",
       "ok": true,
-      "detail": "HTTP 200, 2,072 KB in 302 ms"
+      "detail": "HTTP 200, 2,287 KB in 806 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000069891.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001077688.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001482541.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001540159.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_0001171843-26-007985-index.htm",
-    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_exh_991.htm",
-    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_index.json",
-    "www.sec.gov_Archives_edgar_data_1482541_000148254126000098_exhibit991-earningsrelea.htm",
-    "www.sec.gov_Archives_edgar_data_1482541_000148254126000098_index.json"
+    "www.sec.gov_Archives_edgar_data_1540159_000117184326008070_0001171843-26-008070-index.htm",
+    "www.sec.gov_Archives_edgar_data_1540159_000117184326008070_exh_991.htm",
+    "www.sec.gov_Archives_edgar_data_1540159_000117184326008070_index.json",
+    "www.sec.gov_Archives_edgar_data_69891_000143774926039529_0001437749-26-039529-index.htm",
+    "www.sec.gov_Archives_edgar_data_69891_000143774926039529_ex_1057171.htm",
+    "www.sec.gov_Archives_edgar_data_69891_000143774926039529_index.json"
   ]
 }
